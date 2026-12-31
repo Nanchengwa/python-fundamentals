@@ -9,3 +9,10 @@ A collection of Python command-line tools and problem-solving scripts built ahea
 - **`zcas_course_lookup.py`** — Dictionary-based lookup tool mapping Year 2 ZCAS module codes to course titles.
 - **`battery_drain_simulator.py`** — Loop-based battery depletion estimator.
 - **`booking_cost_calculator.py` & `bus_ticket_calculator.py`** — Fare and pricing calculators using conditional logic and functions.
+- - **`fizz_buzz.py`** — Classic divisibility logic (`FizzBuzz`) with exception-handled integer input.
+- **`safe_divide.py`** — Crash-proof division calculator catching `ZeroDivisionError` and `ValueError`.
+- **`trades.py`** — Tuple-unpacking trade categorizer sorting setups into profit, loss, and break-even buckets.
+- **`group_by_grade.py`** — Student score processor grouping pass/fail results into dictionary lists.
+- **`even_odd_checker.py`** — Ternary-expression parity checker collecting user-entered integers.
+- **`car_simulator.py`** — State-tracking command simulator handling start, stop, help, and quit commands.
+
