@@ -15,7 +15,7 @@ A collection of Python command-line tools and problem-solving scripts built ahea
 - **`group_by_grade.py`** — Student score processor grouping pass/fail results into dictionary lists.
 - **`even_odd_checker.py`** — Ternary-expression parity checker collecting user-entered integers.
 - **`car_simulator.py`** — State-tracking command simulator handling start, stop, help, and quit commands.
-- - **`student_class.py`** — `ZCASStudent` OOP class tracking course grades and computing cumulative 4.0 GPA.
+- **`student_class.py`** — `ZCASStudent` OOP class tracking course grades and computing cumulative 4.0 GPA.
 - **`bank_account.py`** — `BankAccount` class supporting deposits, overdraft-protected withdrawals, and formatted balance checks.
 - **`car_class.py`** — Parent `Car` and child `SportsCar` classes demonstrating inheritance and method extension.
 - **`utils.py` & `find_max_app.py`** — Custom module and driver script demonstrating cross-file imports.
